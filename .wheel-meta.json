@@ -1,0 +1,19 @@
+{
+  "wheel_id": 155,
+  "structure": "umbrella",
+  "slug": "springfieldlakesgaragedoors-101",
+  "project": "garage-door-repairs-springfield-comparison-0c1b1c6a438bb87e9c2a",
+  "parent_t1_ref": "springfieldlakesgaragedoors-150",
+  "node_role": "feeder",
+  "money_target": "springfieldlakesgaragedoors.com.au",
+  "primary_kw": "garage door repairs springfield comparison",
+  "intended_url": "http://garage-door-repairs-springfield-comparison-0c1b1c6a438bb87e9c2a.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "writeback_nonce": "c08f5779e9c48ded",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/springfieldlakesgaragedoors-150/",
+      "anchor": "garage door repairs springfield",
+      "rel": "follow"
+    }
+  ]
+}
